@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="오션블루는 통신사 플랫폼에서 일상에 필요한 구독 서비스를 기획하고 운영합니다."
+    />
+    <title>오션블루 | OCEAN BLEU</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="assets/vendor/gsap.min.js" defer></script>
+    <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+    <script src="assets/vendor/ScrollSmoother.min.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <div class="gnb-blur" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+      <div class="wrap header">
+        <a class="logo" href="#top" aria-label="오션블루 홈"
+          ><img src="assets/logo-black.svg" alt=""
+        /></a>
+        <nav aria-label="주 메뉴">
+          <a href="#business">비즈니스</a><a href="#services">서비스</a
+          ><a href="#company">회사소개</a><a href="#news">뉴스룸</a
+          ><a href="#careers">채용</a>
+        </nav>
+      </div>
+    </header>
+    <div id="smooth-wrapper">
+      <div id="smooth-content">
+        <main>
+          <section class="hero" data-header-tone="dark">
+            <video
+              class="hero-video"
+              muted
+              loop
+              playsinline
+              poster="hero-exterior.jpg"
+              aria-hidden="true"
+            >
+              <source src="assets/hero-video.mp4" type="video/mp4" />
+            </video>
+            <div class="wrap hero-copy">
+              <h1>당연한 불편에 질문하고,<br />매일 쓰는 서비스로 답합니다.</h1>
+              <p>
+                헬스케어 · 안심클라우드 · 휴대폰분실피해방지.<br />통신사 플랫폼
+                위에서 세 개의 구독 서비스를 직접 기획하고 운영합니다.
+              </p>
+            </div>
+          </section>
+
+          <section id="company" class="philosophy">
+            <p class="label">PHILOSOPHY</p>
+            <h2>당연함에 질문하고,<br />더 나은 답을 찾습니다.</h2>
+            <div class="values">
+              <div class="values-track">
+                <div class="values-group">
+                  <article class="value">
+                    <img src="assets/philosophy-img01.jpg" alt="" />
+                    <div>
+                      <h3>CONNECT</h3>
+                      <p>
+                        흩어진 기록과 서비스를 하나로 잇습니다.<br>따로 놀던
+                        데이터는 모일 때 비로소 쓸모가 생깁니다.
+                      </p>
+                    </div>
+                  </article>
+                  <article class="value">
+                    <img src="assets/philosophy-img02.jpg" alt="" />
+                    <div>
+                      <h3>TRUST</h3>
+                      <p>
+                        맡기신 것을 안전하게 지킵니다.<br>본인 확인과 암호화는
+                        기본이고, 그다음을 고민합니다.
+                      </p>
+                    </div>
+                  </article>
+                  <article class="value value-everyday">
+                    <img src="assets/philosophy-img03.jpg" alt="" />
+                    <div>
+                      <h3>EVERYDAY</h3>
+                      <p>
+                        하루에 한 번 열어보게 만듭니다.<br>특별한 날이 아니라
+                        평범한 날에 쓰이는 서비스를 지향합니다.
+                      </p>
+                    </div>
+                  </article>
+                  <article class="value value-better">
+                    <img src="assets/philosophy-img04.jpg" alt="" />
+                    <div>
+                      <h3>BETTER LIFE</h3>
+                      <p>
+                        기록이 쌓이면 달라집니다.<br>어제보다 나은 하루를 숫자가
+                        아니라 변화로 보여드립니다.
+                      </p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section id="business" class="business">
+            <div class="wrap">
+              <p class="label">BUSINESS</p>
+              <h2>
+                통신 3사 메가 플랫폼에서<br />고객 가치와 사업 성장을
+                연결합니다.
+              </h2>
+              <div class="orbit">
+                <div class="orbit-line orbit-tilted" aria-hidden="true">
+                  <svg class="orbit-dashed" viewBox="0 0 1245.58 398.587" preserveAspectRatio="none">
+                    <ellipse cx="622.79" cy="199.2935" rx="622.79" ry="199.2935" vector-effect="non-scaling-stroke" />
+                  </svg>
+                  <span class="orbit-light" aria-hidden="true"></span>
+                </div>
+                <div class="orbit-line">
+                  <img src="assets/fb128.svg" alt="" />
+                  <span class="orbit-light" aria-hidden="true"></span>
+                  <b class="orbit-label health">건강 관리</b>
+                  <b class="orbit-label life">생활 편의</b>
+                  <b class="orbit-label safety">디지털 안전</b>
+                </div>
+                <div class="logo orbit-logo">
+                  <img src="assets/business-logo.svg" alt="오션블루" />
+                </div>
+                <strong class="skt">SKT</strong><strong class="kt">KT</strong
+                ><strong class="lgu">LG U+</strong>
+              </div>
+            </div>
+            <div class="wordmark" aria-hidden="true">
+              <div class="wordmark-track">
+                <span>OCEAN BLEU</span>
+                <span>OCEAN BLEU</span>
+              </div>
+            </div>
+          </section>
+
+          <section id="services" class="wrap services">
+            <div>
+              <p class="label">SERVICES</p>
+              <h2>
+                건강한 일상, 안전한 디지털 생활.<br />고객이 매일 체감하는
+                가치를 만듭니다.
+              </h2>
+              <div class="tabs" aria-label="서비스 선택">
+                <button type="button" aria-pressed="true" data-service="health">
+                  생활건강/헬스케어
+                </button>
+                <button type="button" aria-pressed="false" data-service="cloud">
+                  안심클라우드
+                </button>
+                <button type="button" aria-pressed="false" data-service="phone">
+                  휴대폰분실피해방지(폰지킴)
+                </button>
+              </div>
+              <div id="service-features" class="features" aria-live="polite">
+                <details open name="features" data-image="assets/service-img01-01.png">
+                  <summary>건강 상태 기록</summary>
+                  <p>
+                    건강검진 결과지 한 장으로 끝나던 건강 관리를,<br />매일의
+                    기록과 상담으로 이어지게 만듭니다.
+                  </p>
+                </details>
+                <details name="features" data-image="assets/service-img01-02.png.png">
+                  <summary>건강검진 분석</summary>
+                  <p>
+                    건강검진 결과를 확인하고 건강 상태를 살펴볼 수 있습니다.
+                  </p>
+                </details>
+                <details name="features" data-image="assets/service-img01-03.png.png">
+                  <summary>맞춤 식단 상담</summary>
+                  <p>건강 상태에 맞는 식단 관리 방법을 알아봅니다.</p>
+                </details>
+                <details name="features" data-image="assets/service-img01-04.png.png">
+                  <summary>맞춤 운동 상담</summary>
+                  <p>일상에서 실천할 수 있는 운동을 알아봅니다.</p>
+                </details>
+                <details name="features" data-image="assets/service-img01-05.png.png">
+                  <summary>건강 리워드 모으기</summary>
+                  <p>건강 관리 활동을 통해 리워드를 모을 수 있습니다.</p>
+                </details>
+              </div>
+              <button class="pill" type="button" id="service-more">
+                생활건강/헬스케어 자세히
+                <img class="pill-icon" src="assets/160a9.svg" alt="" />
+              </button>
+            </div>
+            <figure class="phone" id="service-mockup">
+              <img
+                src="assets/service-img01-01.png"
+                alt="생활건강 헬스케어 서비스 화면"
+              />
+            </figure>
+          </section>
+
+          <section class="growth" data-header-tone="dark">
+            <div class="wrap">
+              <p class="label">GROWTH</p>
+              <h2>빠르게 성장해 왔습니다.<br />이제 더 큰 변화를 만듭니다.</h2>
+              <div class="metrics">
+                <div>
+                  <strong>2021</strong>
+                  <p>
+                    2021년부터 6년째 구독 서비스를 만들고 운영해오고 있습니다.
+                  </p>
+                </div>
+                <div>
+                  <strong>150만+</strong>
+                  <p>누적 가입자 150만명과 함께 하고 있습니다.</p>
+                </div>
+                <div>
+                  <strong>3 <small>Service</small></strong>
+                  <p>생활건강/헬스케어, 안심클라우드, 휴대폰분실피해방지</p>
+                </div>
+                <div>
+                  <strong>4 <small>Patent</small></strong>
+                  <p>
+                    총 4건의 특허(출원 3건 · 등록 1건) 외 기업부설연구소 인증.
+                  </p>
+                </div>
+              </div>
+              <ol class="timeline">
+                <li>
+                  <strong>2021</strong>
+                  <ul>
+                    <li>(주)오션블루 설립</li>
+                    <li>특허출원 3건 — 고객 관리 · 심리 상태 분석 · 분실단말 보안</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>2022</strong>
+                  <ul>
+                    <li>개인 건강정보 모바일 앱 개발</li>
+                    <li>기술 우수기술기업 인증</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>2023</strong>
+                  <ul>
+                    <li>헬스케어 부가서비스 오픈 (통신 2사)</li>
+                    <li>헬스케어 가입자 100만 돌파</li>
+                    <li>특허등록 — 분실단말의 보안을 위한 서비스 제공 시스템</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>2024</strong>
+                  <ul>
+                    <li>헬스케어 가입자 150만 돌파</li>
+                    <li>벤처기업확인서 혁신성장유형 발급</li>
+                    <li>광화문 사무실로 이전</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>2025</strong>
+                  <ul>
+                    <li>헬스케어 부가서비스 통신 3사 전 플랫폼 제공</li>
+                    <li>연구전담부서 설립인가</li>
+                  </ul>
+                </li>
+                <li>
+                  <strong>2026</strong>
+                  <ul>
+                    <li>안심클라우드 부가서비스 오픈 (통신 2사)</li>
+                    <li>서초구로 사무실 이전</li>
+                    <li>과학기술정보통신부 기업부설연구소 인증</li>
+                  </ul>
+                </li>
+              </ol>
+            </div>            
+          </section>
+
+          <section id="office" class="office">
+            <img
+              class="office-photo"
+              src="assets/d9be1.png"
+              alt="오션블루 양재 사옥 내부"
+              loading="lazy"
+            />
+            <div class="wrap office-copy">
+              <p class="label">OUR OFFICE</p>
+              <h2>
+                핵심 인재가 더 큰 성과를 만들 수 있도록,<br />일하는 환경에도
+                투자합니다.
+              </h2>
+              <div class="office-bottom">
+                <button class="pill" type="button" data-dialog="office-dialog">
+                  사옥 둘러보기
+                  <img class="pill-icon" src="assets/160a9.svg" alt="" />
+                </button>
+                <ul>
+                  <li>대지면적 335 ㎡</li>
+                  <li>연면적 896 ㎡</li>
+                  <li>규모 B1 – 5F</li>
+                  <li>준공 2025. 06</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section id="careers" class="careers" data-header-tone="dark">
+            <div class="wrap careers-grid">
+              <div>
+                <p class="label">JOIN US</p>
+                <h2>스스로 불타는 핵심 인재에게,<br />최고의 기회를.</h2>
+              </div>
+              <div class="jobs">
+                <button type="button" data-dialog="job-dialog">
+                  <span
+                    ><strong>서비스 기획</strong
+                    ><small>신입 · 정규직 · 양재 사옥</small></span
+                  ><span>공고 보기 ↗</span>
+                </button>
+                <button type="button" data-dialog="job-dialog">
+                  <span
+                    ><strong>서비스 기획</strong
+                    ><small>신입 · 정규직 · 양재 사옥</small></span
+                  ><span>공고 보기 ↗</span>
+                </button>
+                <button type="button" data-dialog="job-dialog">
+                  <span
+                    ><strong>서비스 기획</strong
+                    ><small>신입 · 정규직 · 양재 사옥</small></span
+                  ><span>공고 보기 ↗</span>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <section id="news" class="wrap news">
+            <p class="label">NEWS ROOM</p>
+            <h2>오션블루의 새로운 소식과 도전을 만나보세요.</h2>
+            <div class="news-grid">
+              <article>
+                <div>
+                  <p>
+                    <b>보도자료</b>
+                    <time datetime="2026-06-20">2026.06.20</time>
+                  </p>
+                  <h3>
+                    <button class="news-card-button" type="button" data-press="press-office-copy" aria-haspopup="dialog">
+                      오션블루, 양재 신사옥 준공…<br />광화문·가산 사무실 통합
+                    </button>
+                  </h3>
+                </div>
+                <img
+                  src="assets/42762.png"
+                  alt="오션블루 신사옥 외관"
+                  loading="lazy"
+                />
+              </article>
+              <article>
+                <div>
+                  <p>
+                    <b>보도자료</b>
+                    <time datetime="2026-06-20">2026.06.20</time>
+                  </p>
+                  <h3>
+                    <button class="news-card-button" type="button" data-press="press-health-copy" aria-haspopup="dialog">
+                      헬스케어, 통신 3사 전 플랫폼<br />서비스 개시
+                    </button>
+                  </h3>
+                </div>
+                <img
+                  src="assets/ec3e3.png"
+                  alt="오션블루 사옥 라운지"
+                  loading="lazy"
+                />
+              </article>
+              <article>
+                <div>
+                  <p>
+                    <b>공지</b> <time datetime="2026-06-20">2026.06.20</time>
+                  </p>
+                  <h3>개인정보처리방침 개정 안내</h3>
+                </div>
+                <img src="assets/65d07.png" alt="오션블루" loading="lazy" />
+              </article>
+            </div>
+          </section>
+
+          <section class="recruit-banner">
+            <h2>함께 만들 사람을<br />찾고 있습니다</h2>
+            <a class="pill" href="#careers">채용 공고 보기</a>
+          </section>
+        </main>
+
+        <footer class="wrap footer">
+          <address>
+            <a href="mailto:oceanbleu@oceanbleu.co.kr"
+              >oceanbleu@oceanbleu.co.kr</a
+            ><br />
+            <a href="tel:1522-8979">생활건강·헬스케어 1522-8979</a><br />
+            <a href="tel:1522-6436">안심클라우드 1522-6436</a>
+            <small
+              >주식회사 오션블루 | 대표 박주형 사업자등록번호 389-81-02332<br />서울특별시
+              서초구 양재동 2-34</small
+            >
+          </address>
+          <nav aria-label="하단 메뉴">
+            <a href="#business">비즈니스</a><a href="#services">서비스</a
+            ><a href="#company">회사소개</a><a href="#news">뉴스룸</a
+            ><a href="#careers">채용</a>
+          </nav>
+          <div><span>개인정보처리방침</span><span>이용약관</span></div>
+          <strong>© OCEAN BLEU</strong>
+        </footer>
+      </div>
+    </div>
+
+    <dialog id="office-dialog" class="layer-dialog office-dialog" aria-labelledby="office-dialog-title">
+      <form method="dialog" class="office-dialog-actions">
+        <button type="submit" aria-label="사옥 소개 닫기" autofocus>
+          <img src="assets/office/close.svg" alt="" />
+        </button>
+      </form>
+      <div class="office-dialog-panel">
+        <header class="office-dialog-hero">
+          <img class="office-dialog-exterior" src="assets/office/exterior.png" alt="" loading="lazy" />
+          <div class="office-dialog-wordmark" aria-hidden="true">
+            <span>OCEANBLEU HEADQUARTERS</span>
+            <span>OCEANBLEU HEADQUARTERS</span>
+          </div>
+          <img class="office-dialog-exterior office-dialog-silhouette" src="assets/office/exterior.png" alt="" loading="lazy" />
+          <div class="office-dialog-heading">
+            <h2 id="office-dialog-title">오션블루 사옥</h2>
+            <p>서울 서초구 양재동</p>
+          </div>
+        </header>
+        <div class="office-floors">
+          <section class="office-floor" aria-labelledby="office-floor-3">
+            <div class="office-floor-copy">
+              <span>3F</span>
+              <div>
+                <h3 id="office-floor-3">가장 분주한 층</h3>
+                <p class="office-floor-teams">기업부설연구소 · 기획팀<br />회의실 · 라운지</p>
+                <p>입구 중회의실을 공간의 중심으로<br />하늘색 포인트 컬러</p>
+                <p>벽체 레이어링으로 건축물의<br />구조적 형태 강조</p>
+                <p>업무 공간과 휴게 공간의 동선 분리</p>
+              </div>
+            </div>
+            <div class="office-gallery" role="group" aria-label="3층 사진">
+              <img class="office-gallery-photo" src="assets/office/floor-3.png" alt="3층 회의실" loading="lazy" />
+              <img class="office-gallery-photo" src="assets/office/floor-3-1.png" alt="3층 회의실 벽면과 수납장" loading="lazy" hidden />
+            </div>
+          </section>
+          <section class="office-floor" aria-labelledby="office-floor-4">
+            <div class="office-floor-copy">
+              <span>4F</span>
+              <div>
+                <h3 id="office-floor-4">집중하는 층</h3>
+                <p class="office-floor-teams">경영 · 컨텐츠 · 운영기획 · CS팀<br />CFO / CMO실</p>
+                <p>스태프 부서와 CS팀을 분리해<br />각자의 업무에 집중</p>
+                <p>노출 천정과 열린 업무 공간으로 높고 넓은 체감 오픈</p>
+                <p>오픈 미팅존은 스탠딩 바 형태</p>
+              </div>
+            </div>
+            <div class="office-gallery" role="group" aria-label="4층 사진">
+              <img class="office-gallery-photo office-gallery-photo-zoom" src="assets/office/floor-4.png" alt="4층 스탠딩 바 미팅존" loading="lazy" />
+              <img class="office-gallery-photo" src="assets/office/floor-4-1.jpg" alt="4층 스탠딩 바 전경" loading="lazy" hidden />
+            </div>
+          </section>
+          <section class="office-floor" aria-labelledby="office-floor-5">
+            <div class="office-floor-copy">
+              <span>5F</span>
+              <div>
+                <h3 id="office-floor-5">이야기하는 층</h3>
+                <p class="office-floor-teams">전략팀 · 대표이사 집무실<br />라운지 &amp; 카페테리아</p>
+                <p>벽체 없이 바닥 단만으로 공간을 나눠 확장성 확보</p>
+                <p>서로 다른 건축 층고의 차이를 극적으로 강조</p>
+                <p>대표이사 집무실과 라운지를 같은 층에</p>
+              </div>
+            </div>
+            <div class="office-gallery" role="group" aria-label="5층 사진">
+              <img class="office-gallery-photo" src="assets/office/floor-5.png" alt="5층 라운지" loading="lazy" />
+              <img class="office-gallery-photo" src="assets/office/floor-5-alternate.png" alt="5층 라운지 전경" loading="lazy" hidden />
+            </div>
+          </section>
+          <section class="office-floor" aria-labelledby="office-floor-rooftop">
+            <div class="office-floor-copy">
+              <span>RF</span>
+              <div>
+                <h3 id="office-floor-rooftop">여유를 만나는 공간</h3>
+                <p class="office-floor-teams">옥상정원</p>
+                <p>테이블 존과 벤치 존, 그리고 전동 파고라. 날이 좋으면 회의가 여기서 열립니다.</p>
+              </div>
+            </div>
+            <div class="office-gallery" role="group" aria-label="옥상정원 사진">
+              <img class="office-gallery-photo" src="assets/office/rooftop.png" alt="옥상정원 파고라와 테이블" loading="lazy" />
+              <img class="office-gallery-photo office-gallery-photo-detail" src="assets/office/rooftop.png" alt="옥상정원 파고라 아래 좌석 상세" loading="lazy" hidden />
+            </div>
+          </section>
+        </div>
+        <template id="office-gallery-controls">
+          <button class="office-gallery-arrow office-gallery-prev" type="button" aria-label="이전 사진">
+            <img src="assets/office/previous.svg" alt="" />
+          </button>
+          <button class="office-gallery-arrow office-gallery-next" type="button" aria-label="다음 사진">
+            <img src="assets/office/next.svg" alt="" />
+          </button>
+        </template>
+      </div>
+    </dialog>
+    <dialog id="press-dialog" class="layer-dialog press-dialog" aria-labelledby="press-dialog-title">
+      <article class="press-dialog-panel">
+        <form method="dialog" class="press-dialog-actions">
+          <button type="submit" aria-label="보도자료 닫기" autofocus>
+            <img src="assets/office/close.svg" alt="" />
+          </button>
+        </form>
+        <header class="press-dialog-heading">
+          <p class="press-dialog-meta"><b>보도자료</b> <time></time></p>
+          <h2 id="press-dialog-title"></h2>
+        </header>
+        <img class="press-dialog-image" alt="" />
+        <div class="press-dialog-copy"></div>
+      </article>
+    </dialog>
+    <template id="press-office-copy">
+      <p>오션블루가 서울 서초구 양재동에 신사옥을 마련하고, 광화문과 가산에 나뉘어 있던 사무실을 통합했다.</p>
+      <p>신사옥에는 기업부설연구소와 기획팀의 업무 공간, 회의실과 라운지, 옥상정원이 마련됐다. 층별로 업무에 집중하는 공간과 여러 팀이 만나 의견을 나누는 공간을 배치했다.</p>
+      <p>오션블루는 한곳에 모인 팀들이 서비스 기획부터 운영까지 더 긴밀하게 협업할 수 있도록 업무 환경을 꾸준히 개선할 계획이다.</p>
+    </template>
+    <template id="press-health-copy">
+      <p>오션블루가 SKT·KT·LG U+ 플랫폼을 통해 생활건강·헬스케어 서비스를 제공한다. 이용자는 각 통신사 플랫폼에서 서비스 이용 방법을 확인할 수 있다.</p>
+      <p>생활건강·헬스케어는 건강 상태 기록과 건강검진 결과 분석을 지원한다. 식단과 운동 상담을 통해 건강검진 결과를 일상 속 관리로 이어갈 수 있도록 구성했다.</p>
+      <p>오션블루는 이용자의 의견을 바탕으로 건강 정보와 관리 기능을 개선해 나갈 계획이다.</p>
+    </template>
+    <dialog id="job-dialog">
+      <form method="dialog"><button aria-label="닫기">×</button></form>
+      <h2>서비스 기획</h2>
+      <p>신입 · 정규직 · 양재 사옥</p>
+      <p>
+        채용 문의
+        <a href="mailto:oceanbleu@oceanbleu.co.kr">oceanbleu@oceanbleu.co.kr</a>
+      </p>
+    </dialog>
+    <dialog id="service-dialog">
+      <form method="dialog"><button aria-label="닫기">×</button></form>
+      <h2></h2>
+      <p></p>
+    </dialog>
+  </body>
+</html>
